@@ -57,7 +57,7 @@ export default function Navbar() {
           <Image
             src="/logo.png"
             alt=""
-            width={1195}
+            width={512}
             height={512}
             className="block h-9 w-auto"
             priority

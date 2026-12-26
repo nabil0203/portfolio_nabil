@@ -1,3 +1,5 @@
+import type { LucideIcon } from 'lucide-react'
+
 // Portfolio Data Types
 
 export interface SiteMetadata {
@@ -13,6 +15,11 @@ export interface PersonalInfo {
   title: string
   heroDescription: string
   aboutDescription: string[]
+}
+
+export interface Stat {
+  label: string
+  value: string
 }
 
 export interface Education {
@@ -59,6 +66,13 @@ export interface VolunteerExperience {
   description?: string
 }
 
+export interface Certification {
+  title: string
+  issuer: string
+  icon: string
+  images: string[]
+}
+
 export interface Contact {
   email: string
   phone?: string
@@ -66,4 +80,13 @@ export interface Contact {
   github: string
   linkedin: string
   resume?: string
+  cv?: string
+}
+
+export interface ContactItem {
+  icon: LucideIcon
+  label: string
+  value: string
+  href?: string
+  color: string
 }

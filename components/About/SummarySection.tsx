@@ -1,7 +1,7 @@
 'use client'
 
 import { personalInfo } from '@/data/portfolioData'
-import { User, Sparkles } from 'lucide-react'
+import { Sparkles } from 'lucide-react'
 
 export default function SummarySection() {
   return (

@@ -1,6 +1,7 @@
 'use client'
 
 import { useRef, useState } from 'react'
+import Image from 'next/image'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Check, Code2, ExternalLink, Github } from 'lucide-react'
 import SectionHeader from '../SectionHeader'
@@ -102,11 +103,13 @@ export default function ProjectsSection() {
                   {/* Screenshot — natural proportions, never cropped */}
                   <div className="w-full bg-steel-200 border-b border-steel-300">
                     {project.imageUrl ? (
-                      <img
+                      <Image
                         src={project.imageUrl}
                         alt={`${project.title} screenshot`}
+                        width={0}
+                        height={0}
+                        sizes="(min-width: 1024px) 720px, 100vw"
                         className="block w-full h-auto"
-                        decoding="async"
                       />
                     ) : (
                       <div className="flex items-center justify-center py-14">

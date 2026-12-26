@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { Award, ArrowUpRight } from 'lucide-react'
 import type { Education } from '@/data/portfolioDataTypes'
 
@@ -22,7 +23,7 @@ export default function EducationCard({ edu }: EducationCardProps) {
 
   const logo = (
     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-steel-300 bg-steel-50 p-2 sm:h-14 sm:w-14 sm:p-2.5">
-      {edu.logo && <img src={edu.logo} alt="" className="h-full w-full object-contain" />}
+      {edu.logo && <Image src={edu.logo} alt="" width={56} height={56} sizes="56px" className="h-full w-full object-contain" />}
     </div>
   )
 

@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Image from 'next/image'
 import { motion } from 'framer-motion'
 import { ArrowUpRight, Code2, Cpu, Globe, ImageIcon } from 'lucide-react'
 import type { ElementType } from 'react'
@@ -46,10 +47,13 @@ export default function CertificationCard({ cert, index, onOpen }: Certification
         {imgError ? (
           <ImageIcon className="h-7 w-7 text-steel-500" aria-hidden="true" />
         ) : (
-          <img
+          <Image
             src={cert.images[0]}
             alt=""
-            className="max-h-full max-w-full rounded-sm border border-steel-300 bg-steel-50 object-contain"
+            width={0}
+            height={0}
+            sizes="(min-width: 1024px) 380px, (min-width: 768px) 50vw, 100vw"
+            className="h-auto w-auto max-h-full max-w-full rounded-sm border border-steel-300 bg-steel-50 object-contain"
             onError={() => setImgError(true)}
           />
         )}

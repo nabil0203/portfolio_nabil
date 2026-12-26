@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google'
 import './globals.css'
-import { personalInfo, siteMetadata } from '@/data/portfolioData'
+import { contactData, educationData, personalInfo, siteMetadata } from '@/data/portfolioData'
 
 const display = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-display', display: 'swap' })
 const body = Inter({ subsets: ['latin'], variable: '--font-body', display: 'swap' })
@@ -44,9 +44,34 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: personalInfo.name,
+    url: siteMetadata.url,
+    description: siteMetadata.description,
+    image: `${siteMetadata.url}/images/profile.jpg`,
+    email: `mailto:${contactData.email}`,
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: contactData.location,
+      addressCountry: 'BD',
+    },
+    alumniOf: educationData.map(edu => ({
+      '@type': 'EducationalOrganization',
+      name: edu.institution,
+      ...(edu.url ? { url: edu.url } : {}),
+    })),
+    sameAs: [contactData.github, contactData.linkedin].filter(Boolean),
+  }
+
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body className="font-sans min-h-screen bg-steel-50 text-steel-800">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         {children}
       </body>
     </html>

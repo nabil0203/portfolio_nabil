@@ -1,5 +1,6 @@
 'use client'
 
+import { useState } from 'react'
 import Image from 'next/image'
 import { ArrowUpRight, Code } from 'lucide-react'
 import type { Skill } from '@/data/portfolioDataTypes'
@@ -11,6 +12,7 @@ interface SkillCardProps {
 
 /** A single skill chip — size is responsive via Tailwind classes. */
 function SkillChip({ skill }: { skill: Skill }) {
+  const [imgError, setImgError] = useState(false)
   const Tag = skill.url ? 'a' : 'div'
 
   return (
@@ -29,7 +31,7 @@ function SkillChip({ skill }: { skill: Skill }) {
       `}
     >
       <span className="flex items-center justify-center shrink-0 w-[18px] h-[18px] sm:w-[22px] sm:h-[22px]">
-        {skill.logo ? (
+        {skill.logo && !imgError ? (
           <Image
             src={skill.logo}
             alt=""
@@ -37,6 +39,7 @@ function SkillChip({ skill }: { skill: Skill }) {
             height={22}
             className="object-contain"
             unoptimized
+            onError={() => setImgError(true)}
           />
         ) : (
           <Code className="text-steel-500 w-3.5 h-3.5 sm:w-4 sm:h-4" />

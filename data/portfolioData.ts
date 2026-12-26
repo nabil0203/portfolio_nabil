@@ -4,18 +4,22 @@ import { Mail, MapPin, Linkedin, Phone } from 'lucide-react'
 import {
   PersonalInfo,
   SiteMetadata,
+  Stat,
+  Education,
   Contact,
+  ContactItem,
   Skill,
   Project,
   VolunteerExperience,
-  PersonalDetails
+  PersonalDetails,
+  Certification
 } from '@/data/portfolioDataTypes'
 
 
 // Site Metadata
 export const siteMetadata: SiteMetadata = {
   title: 'Chowdhury Nabil Ahmed',
-  description: 'Computer Science Undergraduate specializing in Software Engineering, skilled in Data Structures and Algorithms, Web Development, and Machine Learning.',
+  description: 'Software Engineering graduate, skilled in Data Structures and Algorithms, Web Development, and Machine Learning.',
   keywords: ['Chowdhury Nabil Ahmed', 'Software Engineer', 'Computer Science', 'Web Development', 'Machine Learning', 'Portfolio'],
   url: 'https://nabil0203.vercel.app',
   siteName: 'Nabil Portfolio'
@@ -25,18 +29,19 @@ export const siteMetadata: SiteMetadata = {
 // Personal Information
 export const personalInfo: PersonalInfo = {
   name: 'Chowdhury Nabil Ahmed',
-  title: 'Software Developer, Majoring in Software Engineering',
-  heroDescription: 'Building scalable web applications with Django and React. Problem solver with 400+ solved problems across major platforms.',
+  title: 'Software Developer, Problem Solver, Project Management Enthusiast',
+  heroDescription: 'Building scalable web applications with Django and React. Strong in problem solving, team leadership and adaptability, with 400+ problems solved',
   aboutDescription: [
-    'I’m a Software Engineering undergraduate with a focus on web development using Django, React, and REST APIs. I prioritize clean architecture, performance, and maintainable code.',
+    'I’m a Software Engineering graduate with a focus on web development using Django, React, and REST APIs. I prioritize clean architecture, performance, and maintainable code.',
     'Building systems that solve real-world problems, including e-commerce platforms, learning management systems, and other productivity tools.',
     'Alongside development, I have a good foundation in Data Structures, Algorithms, and Object-Oriented Programming. Solved 400+ problems on major online platforms.',
-    'Currently open to internship and junior developer opportunities where I can leverage my technical skills, contribute to impactful projects, and grow professionally within a dynamic development team.',
+    'Experienced in team collaboration, project coordination, and taking ownership of responsibilities. Brings research exposure, analytical thinking, adaptability, and effective communication skills, with a commitment to continuous learning and professional growth.',
+    'Currently open to internship and junior developer opportunities where I can leverage my technical skills, contribute to impactful projects, and grow professionally within a dynamic team.',
   ],
 }
 
 // Strong Sides
-export const statsData = [
+export const statsData: Stat[] = [
   {
     label: 'Problems Solved',
     value: '400+',
@@ -57,7 +62,7 @@ export const statsData = [
 
 
 // Education Data
-export const educationData = [
+export const educationData: Education[] = [
   {
     degree: 'BSc. in Software Engineering',
     institution: 'Daffodil International University',
@@ -181,7 +186,7 @@ export const projectsData: Project[] = [
     ],
     githubUrl: 'https://github.com/nabil0203/Farm2Market',
     liveUrl: 'https://farm2market-dtll.onrender.com/',
-    imageUrl: '/images/projects/farm2market.png',
+    imageUrl: '/images/projects/farm2market.jpg',
     year: '2026',
     status: 'Live',
   },
@@ -199,7 +204,7 @@ export const projectsData: Project[] = [
     ],
     githubUrl: 'https://github.com/nabil0203/ShopNest',
     liveUrl: 'https://shopnest-4thm.onrender.com/',
-    imageUrl: '/images/projects/shopnest.png',
+    imageUrl: '/images/projects/shopnest.jpg',
     year: '2025',
     status: 'Live',
   },
@@ -357,7 +362,7 @@ export const volunteerExperiencesData: VolunteerExperience[] = [
   {
     organization: 'Software Engineering Club(SEC), DIU',
     role: 'General Member',
-    duration: 'Feb 2023 - Present',
+    duration: 'Feb 2023 - Dec 2026',
   },
   {
     organization: 'Cyber Security Centre(CSC), DIU',
@@ -368,7 +373,7 @@ export const volunteerExperiencesData: VolunteerExperience[] = [
 
 
 // Certifications Data
-export const certificationsData = [
+export const certificationsData: Certification[] = [
   {
     title: 'Full Stack Web Development with Python, Django & React',
     issuer: 'Ostad',
@@ -407,11 +412,12 @@ export const contactData: Contact = {
   phone: '+8801709548627',
   github: 'https://github.com/nabil0203',
   linkedin: 'https://linkedin.com/in/nabil0203',
-  resume: 'https://drive.google.com/file/d/12LMfHVCskTmOKRfbn6wUQjbzcQ8166xE/view?usp=sharing'
+  resume: 'https://drive.google.com/file/d/12LMfHVCskTmOKRfbn6wUQjbzcQ8166xE/view',
+  cv: 'https://drive.google.com/file/d/1kOOjKpYthq5uiGskWAZs5jy98eQvFgRV/view'
 }
 
 // Contact Items
-export const contactItems = [
+export const contactItems: ContactItem[] = [
   {
     icon: Linkedin,
     label: 'LinkedIn',
@@ -426,13 +432,17 @@ export const contactItems = [
     href: `mailto:${contactData.email}`,
     color: 'text-blue-400'
   },
-  {
-    icon: Phone,
-    label: 'Phone',
-    value: contactData.phone,
-    href: `tel:${contactData.phone}`,
-    color: 'text-green-400'
-  },
+  ...(contactData.phone
+    ? [
+        {
+          icon: Phone,
+          label: 'Phone',
+          value: contactData.phone,
+          href: `tel:${contactData.phone}`,
+          color: 'text-green-400',
+        },
+      ]
+    : []),
   {
     icon: MapPin,
     label: 'Location',

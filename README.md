@@ -9,8 +9,7 @@
 
 A modern, high-performance personal portfolio website built with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS**. Styled with an editorial **"Light Steel"** design system and animated with **Framer Motion**, it features an interactive master–detail project explorer, a full-screen certifications lightbox, a serverless contact form, and performance optimizations.
 
-🔗 **Live Website**: [nabil0203.vercel.app](https://nabil0203.vercel.app/)  
-🔗 **Bio Link**: [nabil0203.bio.link](https://nabil0203.bio.link/)
+🔗 **Live Website**: [nabil0203.vercel.app](https://nabil0203.vercel.app/)
 
 ---
 
@@ -22,8 +21,8 @@ A modern, high-performance personal portfolio website built with **Next.js 14 (A
   - Interactive hero portrait with an offset frame, hover grayscale-to-color transition, and a pulsating "Open to work" availability badge.
 
 - **Editorial Typography**:
-  - **Bricolage Grotesque**: Characterful display font for headlines.
-  - **Instrument Sans**: Clean, readable sans-serif for body copy.
+  - **Plus Jakarta Sans**: Display font for headlines.
+  - **Inter**: Clean, readable sans-serif for body copy.
   - Integrated with Next.js font optimization (`next/font/google`) without external font download latency.
 
 - **Master–Detail Project Explorer**:
@@ -52,8 +51,11 @@ A modern, high-performance personal portfolio website built with **Next.js 14 (A
   - Reactive floating **Back to Top** button triggered after scrolling past a threshold.
   - Dedicated support for `prefers-reduced-motion` and custom high-contrast focus rings for keyboard navigation.
 
+- **SEO & Metadata**:
+  - Dynamic OpenGraph preview image (`app/opengraph-image.tsx`), `sitemap.xml` (`app/sitemap.ts`), `robots.txt` (`app/robots.ts`), and `Person` JSON-LD structured data.
+
 - **Performance-First Architecture**:
-  - **Dynamic Lazy Loading**: Below-the-fold sections (`About`, `Skills`, `Projects`, `Education`, `Certifications`, `AdditionalInfo`, `Contact`) are dynamically imported with `next/dynamic` to minimize initial JavaScript bundle size (~149 kB first load).
+  - **Dynamic Lazy Loading**: Below-the-fold sections (`About`, `Skills`, `Projects`, `Education`, `Certifications`, `AdditionalInfo`, `Contact`) are dynamically imported with `next/dynamic` to minimize initial JavaScript bundle size.
   - **Static Site Generation (SSG)**: Fast TTFB and pre-rendered pages.
   - **Decoupled Data Architecture**: All portfolio data is centralized in strictly typed TypeScript files (`data/portfolioData.ts`).
 
@@ -68,7 +70,7 @@ A modern, high-performance personal portfolio website built with **Next.js 14 (A
 | **Styling** | [Tailwind CSS 3](https://tailwindcss.com/) (Custom Light Steel design tokens, PostCSS, Autoprefixer) |
 | **Animation** | [Framer Motion 12](https://www.framer.com/motion/) (Scroll reveals, layout animations, exit transitions) |
 | **Icons** | [Lucide React](https://lucide.dev/) & Brand SVGs via Devicon / Simple Icons |
-| **Fonts** | [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque) & [Instrument Sans](https://fonts.google.com/specimen/Instrument+Sans) |
+| **Fonts** | [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans) & [Inter](https://fonts.google.com/specimen/Inter) |
 | **Form Backend** | [Web3Forms](https://web3forms.com/) (Serverless email dispatch) |
 | **Deployment** | [Vercel](https://vercel.com/) |
 
@@ -81,8 +83,11 @@ portfolio_nabil/
 ├── app/
 │   ├── favicon.ico              # Browser favicon
 │   ├── globals.css              # Custom styling, Tailwind layers, Light Steel utilities
-│   ├── layout.tsx               # Root layout, Google Fonts, SEO & OpenGraph metadata
-│   └── page.tsx                 # Home page with dynamic below-the-fold imports
+│   ├── layout.tsx               # Root layout, Google Fonts, SEO, OpenGraph & JSON-LD metadata
+│   ├── opengraph-image.tsx      # Dynamic OpenGraph social preview image
+│   ├── page.tsx                 # Home page with dynamic below-the-fold imports
+│   ├── robots.ts                # Generated robots.txt
+│   └── sitemap.ts               # Generated sitemap.xml
 ├── components/
 │   ├── About/                   # About overview, academic stats, problem-solving highlights
 │   │   ├── AboutCard.tsx
@@ -109,6 +114,7 @@ portfolio_nabil/
 │   │   ├── HeroButton.tsx
 │   │   ├── HeroImage.tsx
 │   │   ├── HeroSection.tsx
+│   │   ├── RotatingTitle.tsx
 │   │   └── ScrollIndicator.tsx
 │   ├── Navbar/                  # Sticky navigation bar with mobile drawer & active section spy
 │   │   └── Navbar.tsx
@@ -183,6 +189,7 @@ portfolio_nabil/
 | `npm run dev` | Starts the Next.js local development server on port 3000 |
 | `npm run build` | Compiles the production build with type checking and page optimization |
 | `npm run start` | Runs the compiled Next.js production server |
+| `npm run typecheck` | Runs strict TypeScript type checking (`tsc --noEmit`) |
 
 ---
 
@@ -198,7 +205,7 @@ The portfolio is architected to decouple content from code. You can update the c
    - `skillsData`: Grouped skills with optional brand logo URLs and official websites.
    - `projectsData`: Project listings, status (`Live`, `In Development`, `Archived`), tech stack, key bullet points, and repository/live URLs.
    - `certificationsData`: Certification title, issuing authority, and credential image arrays.
-   - `contactData`: Email, bio link, location, LinkedIn, GitHub, and Resume link.
+   - `contactData`: Email, location, phone, LinkedIn, GitHub, Resume, and CV links.
 
 2. **Contact Form Setup** (`data/constants.ts`):
    - To receive emails via the contact form, get a free access key from [Web3Forms](https://web3forms.com/) and update `WEB3FORMS_ACCESS_KEY` in `data/constants.ts`.
@@ -223,10 +230,9 @@ The project is optimized for zero-configuration deployment on **Vercel**:
 ## 👤 Author
 
 **Chowdhury Nabil Ahmed**  
-*Software Developer — Majoring in Software Engineering*
+*Software Developer — BSc. in Software Engineering Graduate*
 
 - 🌐 **Live Portfolio**: [nabil0203.vercel.app](https://nabil0203.vercel.app)
-- 🔗 **Bio Link**: [nabil0203.bio.link](https://nabil0203.bio.link)
 - 💼 **LinkedIn**: [linkedin.com/in/nabil0203](https://linkedin.com/in/nabil0203)
 - 🐙 **GitHub**: [@nabil0203](https://github.com/nabil0203)
 - 📧 **Email**: [nabilahmed0203@gmail.com](mailto:nabilahmed0203@gmail.com)
@@ -235,4 +241,4 @@ The project is optimized for zero-configuration deployment on **Vercel**:
 
 ## 📄 License
 
-This project is open-source and available under the terms of the MIT License.
+All rights reserved. See repository owner for reuse terms.

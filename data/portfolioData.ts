@@ -136,7 +136,6 @@ export const skillsData: Skill[] = [
   { name: 'Data Structures', category: 'Core Concepts' },
   { name: 'Algorithms', category: 'Core Concepts' },
   { name: 'OOP', category: 'Core Concepts' },
-  { name: 'Design Patterns', category: 'Core Concepts' },
   { name: 'Project Management', category: 'Core Concepts' },
 
   // Problem Solving Platforms

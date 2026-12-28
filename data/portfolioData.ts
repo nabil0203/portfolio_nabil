@@ -133,10 +133,11 @@ export const skillsData: Skill[] = [
   { name: 'Vercel', category: 'Deployment', logo: 'https://cdn.simpleicons.org/vercel' },
 
   // Others
-  { name: 'Data Structures', category: 'Others' },
-  { name: 'Algorithms', category: 'Others' },
-  { name: 'OOP', category: 'Others' },
-  { name: 'Design Patterns', category: 'Others' },
+  { name: 'Data Structures', category: 'Core Concepts' },
+  { name: 'Algorithms', category: 'Core Concepts' },
+  { name: 'OOP', category: 'Core Concepts' },
+  { name: 'Design Patterns', category: 'Core Concepts' },
+  { name: 'Project Management', category: 'Core Concepts' },
 
   // Problem Solving Platforms
   { name: 'Codeforces', category: 'Problem Solving Platforms', url: 'https://codeforces.com/profile/BlaZe_0203', logo: 'https://cdn.simpleicons.org/codeforces' },

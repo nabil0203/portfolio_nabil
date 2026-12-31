@@ -10,10 +10,11 @@ import { SCROLL_THRESHOLD } from '@/data/constants'
 
 const navItems = [
   { id: 'about', label: 'About' },
+  { id: 'education', label: 'Education' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
-  { id: 'education', label: 'Education' },
   { id: 'certifications', label: 'Certifications' },
+  { id: 'research', label: 'Research' },
   { id: 'additional-information', label: 'Additional' },
 ]
 const contactItem = { id: 'contact', label: 'Contact' }

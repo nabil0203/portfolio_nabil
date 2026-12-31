@@ -11,6 +11,7 @@ const SkillsSection = dynamic(() => import('@/components/Skills/SkillsSection'))
 const ProjectsSection = dynamic(() => import('@/components/Projects/ProjectsSection'))
 const AdditionalInfoSection = dynamic(() => import('@/components/AdditionalInfo/AdditionalInfoSection'))
 const CertificationsSection = dynamic(() => import('@/components/Certifications/CertificationsSection'))
+const ResearchSection = dynamic(() => import('@/components/Research/ResearchSection'))
 const ContactSection = dynamic(() => import('@/components/Contact/ContactSection'))
 const BackToTop = dynamic(() => import('@/components/BackToTop'))
 
@@ -24,13 +25,16 @@ export default function Home() {
         <AboutSection />
       </MotionDiv>
       <MotionDiv>
+        <EducationSection />
+      </MotionDiv>
+      <MotionDiv>
         <SkillsSection />
       </MotionDiv>
       <MotionDiv>
         <ProjectsSection />
       </MotionDiv>
       <MotionDiv>
-        <EducationSection />
+        <ResearchSection />
       </MotionDiv>
       <MotionDiv>
         <CertificationsSection />

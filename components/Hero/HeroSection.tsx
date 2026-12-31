@@ -55,14 +55,14 @@
               </motion.p>
 
               <motion.div variants={item} className="grid w-full max-w-xl grid-cols-2 gap-3 min-[520px]:grid-cols-4 md:grid-cols-2 xl:grid-cols-4">
-                {contactData.resume && (
-                  <HeroButton href={contactData.resume} Icon={FileText} ariaLabel="View my Resume"  >
-                    Resume
-                  </HeroButton>
-                )}
                 {contactData.cv && (
                   <HeroButton href={contactData.cv} Icon={ScrollText} ariaLabel="View my CV">
                     CV
+                  </HeroButton>
+                )}
+                {contactData.resume && (
+                  <HeroButton href={contactData.resume} Icon={FileText} ariaLabel="View my Resume"  >
+                    Resume
                   </HeroButton>
                 )}
                 <HeroButton href={contactData.github} Icon={Github} ariaLabel="Open my GitHub profile">

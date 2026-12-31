@@ -12,7 +12,8 @@ import {
   Project,
   VolunteerExperience,
   PersonalDetails,
-  Certification
+  Certification,
+  Research
 } from '@/data/portfolioDataTypes'
 
 
@@ -42,22 +43,10 @@ export const personalInfo: PersonalInfo = {
 
 // Strong Sides
 export const statsData: Stat[] = [
-  {
-    label: 'Problems Solved',
-    value: '400+',
-  },
-  {
-    label: 'CGPA',
-    value: '3.91',
-  },
-  {
-    label: 'Projects Built',
-    value: '5+',
-  },
-  {
-    label: 'Years of Learning',
-    value: '2.5+',
-  }
+  { label: 'Problems Solved', value: '400+', },
+  { label: 'CGPA', value: '3.91', },
+  { label: 'Projects Built', value: '5+', },
+  { label: 'Years of Learning', value: '3+', }
 ]
 
 
@@ -155,7 +144,7 @@ export const projectsData: Project[] = [
     shortDescription: 'A full-stack e-learning platform with role-based access and course management.',
     description: 'A learning management system built with Django REST Framework and React. EduStack supports three user roles - Admins, Teachers, and Students with workflows for course management, video lessons, study materials, assignment submissions, and grading. JWT-based authentication secures access to role-specific features.',
     tools: [
-      'Django', 'Django REST Framework', 'React', 'Vite', 'React Router', 'Axios', 'SQLite','JWT'
+      'Django', 'Django REST Framework', 'React', 'Vite', 'React Router', 'Axios', 'SQLite', 'JWT'
     ],
     features: [
       'Role-based access control for Admins, Teachers, and Students',
@@ -176,13 +165,13 @@ export const projectsData: Project[] = [
     id: 'farm2market',
     title: 'Farm2Market',
     shortDescription: 'A modern multi-role agricultural marketplace.',
-    description: 'A full-featured, modern multi-role agricultural marketplace built with Django. Farm2Market provides a complete online agricultural marketplace with product management, order management, and user authentication.',
-    tools: ['Django', 'Django templates', 'MySQL', 'Supabase', 'Tailwind CSS'],
+    description: 'Led a 3-member team to build a marketplace where farmers and buyers trade directly. Designed a nine-model database, organized the system into five modules and deployed it on Render.',
+    tools: ['Django', 'Django templates', 'PostgreSQL', 'Supabase', 'Tailwind CSS'],
     features: [
       'Role-based access control (Farmer & Buyer)',
       'Product listings & cart management',
-      'Order tracking & logistics coordination',
-      'Real-time notifications'
+      'Order tracking & logistics assignment',
+      'Order notification badges'
     ],
     githubUrl: 'https://github.com/nabil0203/Farm2Market',
     liveUrl: 'https://farm2market-dtll.onrender.com/',
@@ -344,6 +333,20 @@ export const projectsData: Project[] = [
   },
 ]
 
+
+export const researchData: Research[] = [
+  {
+    type: 'Undergraduate Thesis',
+    title: 'Spatial Context Matters More Than Masking Strategy: Self-Supervised Imputation of Missing Climate Data in BD-Agromet56',
+    points: [
+      'Investigated self-supervised learning approaches for imputing missing climate data using spatial context.',
+      'Evaluated the effects of different masking strategies and spatial information on imputation performance.',
+    ],
+    status: 'First author | Submitted for review, QPAIN 2027',
+  },
+]
+
+
 // Additional Information Data
 export const personalDetailsData: PersonalDetails = {
   languages: [
@@ -359,6 +362,11 @@ export const personalDetailsData: PersonalDetails = {
 }
 
 export const volunteerExperiencesData: VolunteerExperience[] = [
+  {
+    organization: 'Department of Software Engineering, DIU',
+    role: 'Class Representative',
+    duration: 'Sep 2025 - Aug 2026',
+  },
   {
     organization: 'Software Engineering Club(SEC), DIU',
     role: 'General Member',
@@ -434,14 +442,14 @@ export const contactItems: ContactItem[] = [
   },
   ...(contactData.phone
     ? [
-        {
-          icon: Phone,
-          label: 'Phone',
-          value: contactData.phone,
-          href: `tel:${contactData.phone}`,
-          color: 'text-green-400',
-        },
-      ]
+      {
+        icon: Phone,
+        label: 'Phone',
+        value: contactData.phone,
+        href: `tel:${contactData.phone}`,
+        color: 'text-green-400',
+      },
+    ]
     : []),
   {
     icon: MapPin,

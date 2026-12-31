@@ -73,6 +73,13 @@ export interface Certification {
   images: string[]
 }
 
+export interface Research {
+  type: string
+  title: string
+  points: string[]
+  status: string
+}
+
 export interface Contact {
   email: string
   phone?: string

@@ -29,7 +29,7 @@ export const siteMetadata: SiteMetadata = {
 // Personal Information
 export const personalInfo: PersonalInfo = {
   name: 'Chowdhury Nabil Ahmed',
-  title: 'Software Developer, Problem Solver, Team Leader, Project Management Enthusiast',
+  title: 'Software Engineer, Problem Solver, Team Leader, Project Management Enthusiast',
   heroDescription: 'Building scalable web applications with Django and React. Strong in problem solving, team leadership and adaptability, with 400+ problems solved',
   aboutDescription: [
     'I’m a Software Engineering graduate with a focus on web development using Django, React, and REST APIs. I prioritize clean architecture, performance, and maintainable code.',

@@ -31,7 +31,7 @@ export const siteMetadata: SiteMetadata = {
 export const personalInfo: PersonalInfo = {
   name: 'Chowdhury Nabil Ahmed',
   title: 'Software Engineer, Problem Solver, Team Leader, Project Management Enthusiast',
-  heroDescription: 'Building scalable web applications with Django and React. Strong in problem solving, team leadership and adaptability, with 400+ problems solved',
+  heroDescription: 'Building scalable web applications with Django and React. Strong in problem solving, team leadership and adaptability.',
   aboutDescription: [
     'I’m a Software Engineering graduate with a focus on web development using Django, React, and REST APIs. I prioritize clean architecture, performance, and maintainable code.',
     'Building systems that solve real-world problems, including e-commerce platforms, learning management systems, and other productivity tools.',
@@ -58,7 +58,8 @@ export const educationData: Education[] = [
     logo: '/images/education/diu.png',
     url: 'https://daffodilvarsity.edu.bd',
     gpa: 'CGPA: 3.91',
-    graduation: 'Jan 2023 - Dec 2026',
+    years: '2023 - 2026',
+    months: 'Jan - Dec',
     description: 'Received 35% CGPA-Based Tuition Waiver (Spring 2023 - Fall 2026)'
   },
   {
@@ -67,7 +68,8 @@ export const educationData: Education[] = [
     logo: '/images/education/jusc.png',
     url: 'https://www.jusc.edu.bd',
     gpa: 'GPA: 5.00',
-    graduation: 'Jun 2018 - Jan 2021',
+    years: '2018 - 2021',
+    months: 'Jun - Jan',
     description: 'Group: Science',
   },
   {
@@ -76,7 +78,8 @@ export const educationData: Education[] = [
     logo: '/images/education/jusc.png',
     url: 'https://www.jusc.edu.bd',
     gpa: 'GPA: 5.00',
-    graduation: 'Jan 2016 - May 2018',
+    years: '2016 - 2018',
+    months: 'Jan - May',
     description: 'Group: Science',
   }
 ];
@@ -131,7 +134,7 @@ export const skillsData: Skill[] = [
 
 
 export const problemSolvingPlatforms: Skill[] = [
-  
+
   { name: 'Codeforces', category: 'Problem Solving Platforms', url: 'https://codeforces.com/profile/BlaZe_0203', logo: 'https://cdn.simpleicons.org/codeforces' },
   { name: 'LeetCode', category: 'Problem Solving Platforms', url: 'https://leetcode.com/u/BlaZe_0203/', logo: 'https://cdn.simpleicons.org/leetcode' },
   { name: 'Beecrowd', category: 'Problem Solving Platforms', url: 'https://judge.beecrowd.com/en/profile/757266', logo: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAclBMVEX////9/P3r5e7x7fO4pMRCAGr18/eKY55fEH76+ftVAHebfKzc0uFRAHTFtc5vNopSAHWjh7Kgg7BZAHmwmb3Tx9pzPo3HuNDYzd5mJIPg2OVoJ4RiGoDRxNiBVZd9T5WWdah5SJGQbKOGXZy+q8ipj7e703yJAAABHklEQVR4AbzQRWLDMBBA0W/FUeWx5ahWwIzp/Y8YZtj2aSUa4j8FCmYzvgvnmh/Dd5HEJDblu8WCmfvlq8wvV2ufbs5yXuXiRXxhvPfOObElL6o6b8JVazrTr5omleG1B5uSoKTDGIDYbXikZY1WdFaRSgZEvubRaEsSGhcDa6uAUJbcJXZERdQSAaVrAYo5dwunKVm6kKPRrQD1UMQxXImWBSfaV0BQxFwNoihJb1knm0Ak431IbkJpCtGXmXUAJXc/bnVqYrxUpIDtfMXNzFVoRWvL441kQOBNwN2fhCQouz7e+AjIXkZpfER5Os1kC+e3j1KJUVDXyq2BS7ZHa9/HfTzUpp6yLOv9yIvSugPxh+UOrOZVpB8F7DesAABdZRHOHW9vPgAAAABJRU5ErkJggg==' },

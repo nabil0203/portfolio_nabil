@@ -27,7 +27,8 @@ export interface Education {
   institution: string
   logo?: string
   url?: string
-  graduation: string
+  years: string
+  months: string
   gpa?: string
   description?: string
 }

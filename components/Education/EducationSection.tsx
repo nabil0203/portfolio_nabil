@@ -7,11 +7,6 @@ import { educationData } from '@/data/portfolioData'
 import type { Education } from '@/data/portfolioDataTypes'
 import EducationCard from './EducationCard'
 
-// "Jan 2023 - Dec 2026" -> { years: "2023 – 2026", months: "Jan – Dec" }
-const parsePeriod = (period: string) => {
-  const m = period.match(/([A-Za-z]+)\s+(\d{4})\s*[-–]\s*([A-Za-z]+)\s+(\d{4})/)
-  return m ? { years: `${m[2]} – ${m[4]}`, months: `${m[1]} – ${m[3]}` } : { years: period, months: '' }
-}
 
 export default function EducationSection() {
   return (
@@ -41,14 +36,13 @@ export default function EducationSection() {
  * Desktop: date | rail | card on one line.
  */
 function TimelineItem({ edu, index, isLast }: { edu: Education; index: number; isLast: boolean }) {
-  const { years, months } = parsePeriod(edu.graduation)
 
   return (
     <li className="relative grid grid-cols-[3.5rem_1fr] gap-x-3 pb-6 last:pb-0 lg:grid-cols-[9rem_4.5rem_1fr] lg:gap-x-8 lg:pb-8">
       {/* Date: beside the logo on phones, left column on desktop */}
       <div className="col-start-2 row-start-1 self-center lg:col-start-1 lg:text-right">
-        <p className="font-display text-base font-bold tabular-nums text-steel-800 lg:text-lg">{years}</p>
-        {months && <p className="text-sm text-steel-500">{months}</p>}
+        <p className="font-display text-base font-bold tabular-nums text-steel-800 lg:text-lg">{edu.years}</p>
+        <p className="text-sm text-steel-500">{edu.months}</p>
       </div>
 
       {/* Rail + logo */}

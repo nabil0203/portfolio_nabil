@@ -22,7 +22,7 @@ const PlainList = ({ items }: { items: string[] }) => (
 
 /** Renders as rows inside the shared profile sheet. */
 export default function PersonalDetails() {
-  const { languages, programs, hobbies } = personalDetailsData
+  const { languages, hobbies } = personalDetailsData
 
   return (
     <>
@@ -42,12 +42,6 @@ export default function PersonalDetails() {
               )
             })}
           </ul>
-        </InfoRow>
-      )}
-
-      {programs.length > 0 && (
-        <InfoRow Icon={GraduationCap} label="Programs">
-          <PlainList items={programs} />
         </InfoRow>
       )}
 

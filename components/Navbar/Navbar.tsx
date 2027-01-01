@@ -13,9 +13,9 @@ const navItems = [
   { id: 'education', label: 'Education' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
-  { id: 'certifications', label: 'Certifications' },
   { id: 'research', label: 'Research' },
-  { id: 'additional-information', label: 'Additional' },
+  { id: 'certifications', label: 'Certifications' },
+  { id: 'additional-information', label: 'Activities' },
 ]
 const contactItem = { id: 'contact', label: 'Contact' }
 const allItems = [...navItems, contactItem]
@@ -46,7 +46,7 @@ export default function Navbar() {
   const ring = 'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-steel-50'
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 bg-steel-800/95 backdrop-blur-md border-b border-steel-700">
+    <motion.header layoutRoot className="fixed inset-x-0 top-0 z-50 bg-steel-800/95 backdrop-blur-md border-b border-steel-700">
       <nav aria-label="Main" className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
         {/* Brand */}
         <button
@@ -150,6 +150,6 @@ export default function Navbar() {
           </motion.div>
         )}
       </AnimatePresence>
-    </header>
+    </motion.header>
   )
 }

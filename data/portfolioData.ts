@@ -59,25 +59,25 @@ export const educationData: Education[] = [
     url: 'https://daffodilvarsity.edu.bd',
     gpa: 'CGPA: 3.91',
     graduation: 'Jan 2023 - Dec 2026',
-    description: '35% Result-Based Waiver Recipient',
+    description: 'Received 35% CGPA-Based Tuition Waiver (Spring 2023 - Fall 2026)'
   },
   {
-    degree: 'HSC in Science',
+    degree: 'Higher Secondary Certificate (HSC)',
     institution: 'Jahangirnagar University School and College',
     logo: '/images/education/jusc.png',
     url: 'https://www.jusc.edu.bd',
     gpa: 'GPA: 5.00',
     graduation: 'Jun 2018 - Jan 2021',
-    description: '',
+    description: 'Group: Science',
   },
   {
-    degree: 'SSC in Science',
+    degree: 'Secondary School Certificate (SSC)',
     institution: 'Jahangirnagar University School and College',
     logo: '/images/education/jusc.png',
     url: 'https://www.jusc.edu.bd',
     gpa: 'GPA: 5.00',
     graduation: 'Jan 2016 - May 2018',
-    description: '',
+    description: 'Group: Science',
   }
 ];
 
@@ -127,7 +127,11 @@ export const skillsData: Skill[] = [
   { name: 'OOP', category: 'Core Concepts' },
   { name: 'Project Management', category: 'Core Concepts' },
 
-  // Problem Solving Platforms
+]
+
+
+export const problemSolvingPlatforms: Skill[] = [
+  
   { name: 'Codeforces', category: 'Problem Solving Platforms', url: 'https://codeforces.com/profile/BlaZe_0203', logo: 'https://cdn.simpleicons.org/codeforces' },
   { name: 'LeetCode', category: 'Problem Solving Platforms', url: 'https://leetcode.com/u/BlaZe_0203/', logo: 'https://cdn.simpleicons.org/leetcode' },
   { name: 'Beecrowd', category: 'Problem Solving Platforms', url: 'https://judge.beecrowd.com/en/profile/757266', logo: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAclBMVEX////9/P3r5e7x7fO4pMRCAGr18/eKY55fEH76+ftVAHebfKzc0uFRAHTFtc5vNopSAHWjh7Kgg7BZAHmwmb3Tx9pzPo3HuNDYzd5mJIPg2OVoJ4RiGoDRxNiBVZd9T5WWdah5SJGQbKOGXZy+q8ipj7e703yJAAABHklEQVR4AbzQRWLDMBBA0W/FUeWx5ahWwIzp/Y8YZtj2aSUa4j8FCmYzvgvnmh/Dd5HEJDblu8WCmfvlq8wvV2ufbs5yXuXiRXxhvPfOObElL6o6b8JVazrTr5omleG1B5uSoKTDGIDYbXikZY1WdFaRSgZEvubRaEsSGhcDa6uAUJbcJXZERdQSAaVrAYo5dwunKVm6kKPRrQD1UMQxXImWBSfaV0BQxFwNoihJb1knm0Ak431IbkJpCtGXmXUAJXc/bnVqYrxUpIDtfMXNzFVoRWvL441kQOBNwN2fhCQouz7e+AjIXkZpfER5Os1kC+e3j1KJUVDXyq2BS7ZHa9/HfTzUpp6yLOv9yIvSugPxh+UOrOZVpB8F7DesAABdZRHOHW9vPgAAAABJRU5ErkJggg==' },
@@ -353,11 +357,9 @@ export const personalDetailsData: PersonalDetails = {
     'Bengali (Native)',
     'English (Proficient)',
   ],
-  programs: [
-    'Aspire Leaders Program 2024 (Harvard Business School)',
-  ],
   hobbies: [
-    'Following global geopolitical trends and international affairs',
+    'Geopolitics',
+    'International Affairs'
   ]
 }
 
@@ -368,14 +370,19 @@ export const volunteerExperiencesData: VolunteerExperience[] = [
     duration: 'Sep 2025 - Aug 2026',
   },
   {
-    organization: 'Software Engineering Club(SEC), DIU',
+    organization: 'Software Engineering Club (SEC), DIU',
     role: 'General Member',
     duration: 'Feb 2023 - Dec 2026',
   },
   {
-    organization: 'Cyber Security Centre(CSC), DIU',
+    organization: 'Cyber Security Centre (CSC), DIU',
     role: 'General Member',
     duration: 'May 2023 - Jun 2024',
+  },
+  {
+    organization: 'Aspire Institute',
+    role: 'Aspire Leaders Program 2024',
+    duration: '',
   },
 ]
 

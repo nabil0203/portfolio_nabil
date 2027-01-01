@@ -55,7 +55,6 @@ export interface Project {
 
 export interface PersonalDetails {
   languages: string[]
-  programs: string[]
   hobbies: string[]
 }
 

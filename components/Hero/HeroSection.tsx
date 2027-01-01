@@ -42,7 +42,7 @@
 
               <motion.h2
                 variants={item}
-                className="w-full text-2xl sm:text-2xl lg:text-3xl font-bold text-steel-300 mb-6 max-w-2xl"
+                className="w-full text-2xl sm:text-2xl lg:text-4xl font-bold text-steel-300 mb-6 max-w-2xl"
               >
                 <RotatingTitle titles={personalInfo.title.split(',').map(t => t.trim())} />
               </motion.h2>
@@ -59,7 +59,7 @@
                   <HeroButton href={contactData.cv} Icon={ScrollText} ariaLabel="View my CV">
                     CV
                   </HeroButton>
-                )}
+                )}  
                 {contactData.resume && (
                   <HeroButton href={contactData.resume} Icon={FileText} ariaLabel="View my Resume"  >
                     Resume

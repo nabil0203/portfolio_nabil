@@ -56,17 +56,17 @@ export default function HeroSection() {
 
             <motion.div variants={item} className="grid w-full max-w-xl grid-cols-2 gap-3 xl:grid-cols-4">
               {/* Resume and CV: full width on phones */}
-              {contactData.resume && (
-                <div className="col-span-2 grid md:col-span-1">
-                  <HeroButton href={contactData.resume} Icon={FileText} ariaLabel="View my Resume">
-                    Resume
-                  </HeroButton>
-                </div>
-              )}
               {contactData.cv && (
                 <div className="col-span-2 grid md:col-span-1">
                   <HeroButton href={contactData.cv} Icon={ScrollText} ariaLabel="View my CV">
                     CV
+                  </HeroButton>
+                </div>
+              )}
+              {contactData.resume && (
+                <div className="col-span-2 grid md:col-span-1">
+                  <HeroButton href={contactData.resume} Icon={FileText} ariaLabel="View my Resume">
+                    Resume
                   </HeroButton>
                 </div>
               )}
